@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digera Design & Tech</title>
+    <link rel="icon" type="image/x-icon" href="png.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- LOGIN MODAL 
+    <div id="login-modal">
+        <div class="modal-content">
+            <h2>Welcome to Digera</h2>
+            <form id="auth-form">
+                <input type="email" id="email" placeholder="Email" required>
+                <input type="password" id="password" placeholder="Password" required>
+                <input type="text" id="name" placeholder="Name (for signup)" style="display:none;">
+                <button type="submit" id="auth-btn">Login</button>
+                <button type="button" id="switch-to-signup">Don't have an account? Sign Up</button>
+                <button type="button" class="guest" id="guest-btn">Continue as Guest</button>
+            </form>
+        </div>
+    </div> -->
+
+    <!-- MAIN SITE CONTENT (hidden until authenticated) -->
+    <div id="main-content" class="hidden">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-brand">
+                    <img src="png.png" alt="Digera Logo" class="nav-logo">
+                    <span class="brand-name">Digera Design & Tech</span>
+                </div>
+                <ul class="nav-links">
+                  <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Work</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+               <!-- <div class="nav-account">
+                    <button id="logout-btn" class="btn-outline">Logout</button>
+                </div>-->
+            </div>
+        </nav>
+
+        <header id="home">
+            <div class="hero">
+                <div class="hero-text">
+                    <h1>Innovative Design & Tech Solutions</h1>
+                    <p>Technology-driven. Design-focused. Business-oriented.</p>
+                </div>
+                <div class="logo-box">
+                    <img src="png.png" alt="Logo">
+                </div>
+            </div>
+        </header>
+
+        <section id="about">
+            <div class="section-title">
+                <h2>About Us</h2>
+                <p>Technology-driven. Design-focused. Business-oriented.</p>
+            </div>
+            <p>Digera Design & Tech is a Nepal-based IT company dedicated to delivering reliable, modern, and result-driven technology solutions. We specialize in software development, web and mobile applications, IT consulting, and digital solutions that help businesses grow and operate efficiently in today’s digital landscape. Our team combines technical expertise with creative thinking to design systems that are practical, scalable, and user-focused.</p><br>
+            <p>At Digera Design & Tech, we are committed to quality, transparency, and long-term partnerships, providing innovative technology services tailored to the needs of businesses in Nepal and beyond.</p>
+        </section>
+
+        <section id="services">
+            <div class="section-title">
+                <h2>Our Services</h2>
+                <p>End-to-end digital solutions</p>
+            </div>
+            <div class="grid">
+                <div class="card">
+                    <h3>Web Development</h3>
+                    <p>Fast, secure, and responsive websites and web applications tailored to your business needs.</p>
+                </div>
+                <div class="card">
+                    <h3>UI/UX Design</h3>
+                    <p>Clean, modern, and user-focused designs that improve engagement and usability.</p>
+                </div>
+                <div class="card">
+                    <h3>Digital Marketing</h3>
+                    <p>Support online growth through SEO, digital ads, and content platforms.</p>
+                </div>
+                <div class="card">
+                    <h3>IT Consulting</h3>
+                    <p>Strategic guidance to help you choose, implement, and optimize the right technologies.</p>
+                </div>
+                <div class="card">
+                    <h3>Cybersecurity Services</h3>
+                    <p>Protect systems and data from threats through security solutions and monitoring.</p>
+                </div>
+                <div class="card">
+                    <h3>Database Management</h3>
+                    <p>Design, manage, and optimize databases for performance and reliability.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio">
+            <div class="section-title">
+                <h2>Our Work</h2>
+                <p>Some projects we are proud of</p>
+            </div>
+            <div class="grid">
+                <div class="card">
+                    <div class="image-box">
+                      <img src="png.png" alt="Logo">
+                    </div>
+                    <h3>Project Name</h3>
+                    <p>....................</p>
+                </div>
+                <div class="card">
+                    <div class="image-box">
+                      <img src="png.png" alt="Logo">
+                    </div>
+                    <h3>Project Name</h3>
+                    <p>....................</p>
+                </div>
+                <div class="card">
+                    <div class="image-box">
+                      <img src="png.png" alt="Logo">
+                    </div>
+                    <h3>Project Name</h3>
+                    <p>....................</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="stats">
+            <div class="section-title">
+                <h2>Our Impact</h2>
+                <p>Results that speak for themselves</p>
+            </div>
+            <div class="grid">
+                <div class="card"><h3>XX</h3><p>Projects Delivered</p></div>
+                <div class="card"><h3>XX</h3><p>Happy Clients</p></div>
+                <div class="card"><h3>XX</h3><p>Years Experience</p></div>
+                <div class="card"><h3>24/7</h3><p>Support</p></div>
+            </div>
+        </section>
+
+        <section id="process">
+            <div class="section-title">
+                <h2>Our Process</h2>
+                <p>Simple, transparent, and effective</p>
+            </div>
+            <div class="grid">
+                <div class="card">
+                    <h3>1. Discover</h3>
+                    <p>We understand your goals, challenges, and requirements.</p>
+                </div>
+                <div class="card">
+                    <h3>2. Design</h3>
+                    <p>We craft intuitive designs and clear technical architecture.</p>
+                </div>
+                <div class="card">
+                    <h3>3. Develop</h3>
+                    <p>We build scalable and secure solutions using modern technologies.</p>
+                </div>
+                <div class="card">
+                    <h3>4. Deliver</h3>
+                    <p>We test, deploy, and support your product for long-term success.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="pricing">
+            <div class="section-title">
+                <h2>Pricing & Plans</h2>
+                <p>Transparent pricing tailored for your needs</p>
+            </div>
+            <div class="grid">
+                <div class="card">
+                    <h3>Starter</h3>
+                    <h2>NPR 15,000</h2>
+                    <p>Perfect for small businesses</p>
+                    <ul>
+                        <li>Basic Website</li>
+                        <li>Responsive Design</li>
+                        <li>3 Month Support</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Professional</h3>
+                    <h2>NPR 40,000</h2>
+                    <p>Best for growing companies</p>
+                    <ul>
+                        <li>Custom Website</li>
+                        <li>Graphics Design</li>
+                        <li>9 Months Support</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Enterprise</h3>
+                    <h2>NOT YET DECLARED</h2>
+                    <p>Large-scale solutions</p>
+                    <ul>
+                        <li>Software Systems</li>
+                        <li>Dedicated Team</li>
+                        <li>Priority Support</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonials">
+            <div class="section-title">
+                <h2>Testimonials</h2>
+                <p>What our clients say</p>
+            </div>
+            <div class="grid">
+                <div class="card">
+                    <p>“Digera Design & Tech delivered an excellent product with great attention to detail.”</p>
+                    <strong>— The Essence Band</strong>
+                </div>
+                <div class="card">
+                    <p>“Professional team, modern design, and reliable support.”</p>
+                    <strong>— Mudkilla Cricket Pathasala</strong>
+                </div>
+            </div>
+        </section>
+
+        <!-- DASHBOARD (for regular users)
+        <section id="dashboard" class="hidden">
+            <div class="section-title">
+                <h2>Client Dashboard</h2>
+                <p>Overview of your account</p>
+            </div>
+            <div class="grid">
+                <div class="card">
+                    <h3>My Projects</h3>
+                    <p>View ongoing and completed projects.</p>
+                </div>
+                <div class="card">
+                    <h3>Invoices & Payments</h3>
+                    <p>Track invoices and payment history.</p>
+                </div>
+                <div class="card">
+                    <h3>Support</h3>
+                    <p>Contact support or raise tickets.</p>
+                </div>
+            </div>
+        </section>-->
+
+        <!-- ADMIN PANEL (for admin users) -->
+        <!-- <section id="admin-panel" class="hidden">
+            <div class="section-title">
+                <h2>Admin Panel</h2>
+                <p>Manage users, content, and more</p>
+            </div>
+            <div class="grid">
+                <div class="card">
+                    <h3>User Management</h3>
+                    <p>View and manage user accounts.</p>
+                </div>
+                <div class="card">
+                    <h3>Content Editor</h3>
+                    <p>Edit website content and projects.</p>
+                </div>
+                <div class="card">
+                    <h3>Analytics</h3>
+                    <p>View site analytics and reports.</p>
+                </div>
+            </div>
+        </section> -->
+
+       <!-- <section id="payments">
+            <div class="section-title">
+                <h2>Payment Methods</h2>
+                <p>Secure and trusted payment options in Nepal</p>
+            </div>
+            <div class="grid">
+                <div class="card payment-card" onclick="selectPayment('eSewa')">eSewa</div>
+                <div class="card payment-card" onclick="selectPayment('FonePay')">FonePay</div>
+                <div class="card payment-card" onclick="selectPayment('IME Pay')">IME Pay</div>
+                <div class="card payment-card" onclick="selectPayment('Bank Transfer')">Bank Transfer</div>
+            </div>
+        </section> -->
+
+        <section id="contact" class="cta">
+            <h2>Let’s Work Together</h2>
+            <p>Have a project in mind? Let’s build something great.</p>
+            <a href="https://www.instagram.com/digeradesigntech/">Contact Us</a>
+        </section>
+
+        <footer>
+            <p>Connect with us</p>
+            <div class="socials">
+                <a href="https://www.facebook.com/profile.php?id=61585569063094" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/digeradesigntech/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://wa.me/+9779748432295" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            </div>
+            <p>© 2026 Digera Design & Tech. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
